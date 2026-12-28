@@ -39,7 +39,7 @@
 
 | Project | Description | Tech Stack | Live Demo |
 |---|---|---|---|
-| [🤖 RecruitSmart](https://github.com/arathism/RecruitSmart) | AI-powered recruitment platform with interview simulator, resume checker & ATS scoring (Major Project) | Flask, PostgreSQL, NLP | [Demo]((https://recruitsmart-2.onrender.com)) |
+| [🤖 RecruitSmart](https://github.com/arathism/RecruitSmart) | AI-powered recruitment platform with interview simulator, resume checker & ATS scoring (Major Project) | Flask, PostgreSQL, NLP | [Demo](https://recruitsmart-2.onrender.com) |
 | [🏆 SkillBridge](https://github.com/arathism/skillsbridge) | Hyperlocal skill marketplace (23rd/887 @ YUVA i-Cause 2026) | HTML, CSS, JS | [Demo](https://arathism.github.io/skillsbridge/) |
 | [🛡️ CyberShield](https://github.com/arathism/CyberShield) | AI-powered cyber threat detection & URL scanner | Python, Flask, HTML | [Demo](https://cybershield-arathi-0dms.onrender.com) |
 | [🖐️ Gesture Analytics](https://github.com/arathism/GestureAnalyticsPlatform) | Hand gesture control system using webcam | Python, OpenCV, MediaPipe | — |
